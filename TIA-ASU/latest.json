@@ -4,7 +4,7 @@
     "asset":  "SiemensAsuLite.exe",
     "size":  67328381,
     "sha256":  "bdcfab0dc96b3fb7948f71d194df58f3af90d50f5ff0d829f12fd33338c824ec",
-    "notes":  "本次更新带来两项重要变化：程序现在支持自动检查并一键更新到最新版本；授权保护体系按新的本地离线方案完成升级，已有注册码全部继续有效，无需重新申请。",
-    "at":  "2026-12-24T03:16:15.088Z",
+    "notes":  "本次更新带来两项重要变化：程序现在支持自动检查并一键更新到最新版本；原有注册码全部继续有效，已激活用户升级后无需重新申请。",
+    "at":  "2026-12-24T03:24:44.014Z",
     "url":  "https://github.com/leewheel/IndustryToolUpdate/releases/download/ASULITE/SiemensAsuLite.exe"
 }
