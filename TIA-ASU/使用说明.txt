@@ -1,4 +1,4 @@
-Siemens ASU Lite v1.2.20261224103226 — TIA Portal 软件更新与 HSP 支持包控制台（原生 WPF 高速版）
+﻿Siemens ASU Lite v1.2.20261224103226 — TIA Portal 软件更新与 HSP 支持包控制台（原生 WPF 高速版）
 =====================================================================
 
 一、这是什么
@@ -185,7 +185,7 @@ Siemens ASU Lite v1.2.20261224103226 — TIA Portal 软件更新与 HSP 支持�
   - 真实 HSP 安装请在确认环境后由用户操作执行；CLI 已验证下载、解压与安装参数生成。
   - 更详细的构建、架构、测试与排错说明见：
     F:\00.SIEMENS-ASU\Document\交接日志.md
-  - 纯用户图文操作指南（简繁双语，各 22 页 PDF，配色与软件界面一致，含界面标注、操作步骤、截图、注册激活与打赏说明、EKB 密钥与未授权组件操作、常见问题；界面与操作未变，PDF 仍为 v1.2.202612221335 版）：
-    F:\00.SIEMENS-ASU\Document\SiemensASULite-v1.2.202612221335-使用说明-简体中文.pdf
-    F:\00.SIEMENS-ASU\Document\SiemensASULite-v1.2.202612221335-使用说明-繁體中文.pdf
+  - 纯用户图文操作指南（简繁双语，各 25 页 PDF，v1.2.20261224103226 版，配色与软件界面一致，含界面标注、操作步骤、截图、注册激活与打赏说明、EKB 密钥与未授权组件操作、软件下载页、技术手册页、程序自动更新、常见问题与注意事项）：
+    F:\00.SIEMENS-ASU\Document\SiemensASULite-v1.2.20261224103226-使用说明-简体中文.pdf
+    F:\00.SIEMENS-ASU\Document\SiemensASULite-v1.2.20261224103226-使用说明-繁體中文.pdf
     （Release\SiemensAsuLite\ 目录下有同名副本）
